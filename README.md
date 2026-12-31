@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png" width="84" alt="MiniWindow 图标">
+  <img src="ic_launcher_round.png" width="84" alt="MiniWindow 图标">
   <h1>MiniWindow</h1>
   <p>面向原生及类原生 Android（AOSP / Stock Android / Pixel / LineageOS）的多任务小窗与自由窗口（Freeform / Floating Window）Xposed 模块。</p>
 
