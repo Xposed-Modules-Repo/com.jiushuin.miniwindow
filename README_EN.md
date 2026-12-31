@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png" width="84" alt="MiniWindow icon">
+  <img src="ic_launcher_round.png" width="84" alt="MiniWindow icon">
   <h1>MiniWindow</h1>
   <p>A freeform and floating-window multitasking Xposed module for AOSP and stock-based Android (Pixel, LineageOS, and similar ROMs).</p>
 
