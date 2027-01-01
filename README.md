@@ -18,14 +18,6 @@
     <strong><a href="https://github.com/JiuShuIn/MiniWindow/releases/latest">前往 GitHub Releases 下载 APK</a></strong>（<a href="https://github.com/JiuShuIn/MiniWindow/releases">全部版本</a>）
   </p>
 
-  <p>
-    <a href="docx/usage.md">使用指南</a> ·
-    <a href="docx/changelog.md">升级日志</a> ·
-    <a href="docx/faq.md">常见问题</a> ·
-    <a href="docx/open-api.md">开放接口</a> ·
-    <a href="docx/development.md">构建与开发</a> ·
-    <a href="docx/build-log.md">更新日志</a>
-  </p>
 </div>
 
 MiniWindow 通过独立虚拟显示器（`VirtualDisplay`）与系统框架集成，为 Android 带来轻量流畅的多任务小窗体验。应用可在全屏、普通悬浮小窗、迷你窗与贴边收纳之间切换，跨屏迁移时保留原有任务状态不重载。界面采用 Kotlin 与 Jetpack Compose 构建，并支持实时渐进模糊与分状态帧率控制。
@@ -192,17 +184,6 @@ MiniWindow 通过 Xposed 接入 Android 系统框架（`system_server`）、Syst
 | [window-core](window-core/) | 纯 Kotlin 实现的窗口排序、手势判定、贴边布局、输入法几何计算、弹簧动画模型与帧率聚合策略 |
 | [blur-compose](blur-compose/) | Compose 主题、通用交互组件，以及 Compose 和原生 View 的渐进模糊渲染 |
 | [platform-contracts](platform-contracts/) | 仅用于编译期的 Android 系统回调声明，运行时由系统提供实现 |
-
-## 文档导航
-
-| 中文文档 | English | 说明 |
-| --- | --- | --- |
-| [使用指南](docx/usage.md) | [Usage Guide](docx/usage.en.md) | 安装配置、四种开窗方式、手势操控、贴边收纳与设置说明 |
-| [常见问题](docx/faq.md) | [FAQ](docx/faq.en.md) | 未激活/未连接、待重启、手势与通知排查以及重启后验收清单 |
-| [开放接口](docx/open-api.md) | [Open API](docx/open-api.en.md) | 通过显式 Activity 或广播唤起选择器与小窗的 Kotlin 协议 |
-| [构建与开发](docx/development.md) | [Build & Development](docx/development.en.md) | Gradle 构建、隔离设备测试、仓库结构、模块修改入口与发布核查 |
-| [升级日志](docx/changelog.md) | [Release Notes](docx/changelog.en.md) | 正式版本更新说明 |
-| [更新日志](docx/build-log.md) | [Changelog](docx/build-log.en.md) | 按版本记录内核与应用端的代码变更与测试补充 |
 
 ## 开源与许可
 
