@@ -14,7 +14,7 @@
   <p><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
   <p>
-    <strong><a href="https://miniwindow.jiushuin.com">Official Website &amp; Docs</a></strong> ·
+    <strong><a href="https://miniwindow.jiushuin.com/en">Official Website &amp; Docs</a></strong> ·
     <strong><a href="https://github.com/JiuShuIn/MiniWindow/releases/latest">Download APK from GitHub Releases</a></strong> (<a href="https://github.com/JiuShuIn/MiniWindow/releases">All releases</a>)
   </p>
 
