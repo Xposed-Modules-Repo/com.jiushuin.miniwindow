@@ -18,14 +18,6 @@
     <strong><a href="https://github.com/JiuShuIn/MiniWindow/releases/latest">Download APK from GitHub Releases</a></strong> (<a href="https://github.com/JiuShuIn/MiniWindow/releases">All releases</a>)
   </p>
 
-  <p>
-    <a href="docx/usage.en.md">Usage Guide</a> ·
-    <a href="docx/changelog.en.md">Release Notes</a> ·
-    <a href="docx/faq.en.md">FAQ</a> ·
-    <a href="docx/open-api.en.md">Open API</a> ·
-    <a href="docx/development.en.md">Build &amp; Dev</a> ·
-    <a href="docx/build-log.en.md">Changelog</a>
-  </p>
 </div>
 
 MiniWindow brings lightweight, responsive multi-window freeform multitasking to stock Android by pairing an Xposed system service with isolated `VirtualDisplay` sessions. Apps transition smoothly between fullscreen, floating window, mini window, and edge-docked states while keeping their task state intact. The companion app and controls are built with Kotlin and Jetpack Compose, featuring progressive blur rendering and per-state frame rate capping.
@@ -192,17 +184,6 @@ Each floating window runs its target task inside a dedicated `VirtualDisplay` re
 | [window-core](window-core/) | Pure Kotlin window ordering, gesture arbitration, edge-dock layout, IME geometry, spring physics, and frame-rate aggregation |
 | [blur-compose](blur-compose/) | Compose theme, reusable UI components, and progressive blur rendering for Compose and native Views |
 | [platform-contracts](platform-contracts/) | Compile-only Android framework callback declarations supplied by the OS at runtime |
-
-## Documentation
-
-| Document | 中文 | Description |
-| --- | --- | --- |
-| [Usage Guide](docx/usage.en.md) | [使用指南](docx/usage.md) | Setup, all launch methods, gestures, edge docking, and settings |
-| [FAQ](docx/faq.en.md) | [常见问题](docx/faq.md) | Troubleshooting activation, reboots, gestures, notifications, and post-reboot checks |
-| [Open API](docx/open-api.en.md) | [开放接口](docx/open-api.md) | Launch the picker or floating windows from external apps via Activity or broadcast |
-| [Build & Development](docx/development.en.md) | [构建与开发](docx/development.md) | Gradle build, isolated device tests, architecture map, and release notice checks |
-| [Release Notes](docx/changelog.en.md) | [升级日志](docx/changelog.md) | Highlights for formal releases |
-| [Changelog](docx/build-log.en.md) | [更新日志](docx/build-log.md) | Kernel and companion-app code changes and tests per release |
 
 ## License & Third-Party Notices
 
